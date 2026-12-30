@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" role="img" aria-label="Writing speed, tokens per second" font-family="IBM Plex Sans,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="0" y="22" font-size="18" font-weight="600" fill="#F2F3F7">Writing speed, tokens per second</text>
+<rect x="0" y="38" width="12" height="12" fill="#A9BCFF"/><text x="18" y="49" font-size="13" fill="#A1A3AF">prose</text>
+<rect x="72" y="38" width="12" height="12" fill="#F2F3F7"/><text x="90" y="49" font-size="13" fill="#A1A3AF">code</text>
+<text x="0" y="93" font-size="15" fill="#F2F3F7">RTX 5090</text>
+<rect x="215" y="70" width="350.5" height="15" fill="#A9BCFF"/><text x="572.5" y="82" font-size="13" fill="#F2F3F7">343</text>
+<rect x="215" y="88" width="610.0" height="15" fill="#F2F3F7"/><text x="832.0" y="100" font-size="13" fill="#F2F3F7">597</text>
+<text x="0" y="147" font-size="15" fill="#F2F3F7">RTX 4090</text>
+<rect x="215" y="124" width="268.7" height="15" fill="#A9BCFF"/><text x="490.7" y="136" font-size="13" fill="#F2F3F7">263</text>
+<rect x="215" y="142" width="474.1" height="15" fill="#F2F3F7"/><text x="696.1" y="154" font-size="13" fill="#F2F3F7">464</text>
+<text x="0" y="201" font-size="15" fill="#F2F3F7">RTX 3090</text>
+<rect x="215" y="178" width="213.6" height="15" fill="#A9BCFF"/><text x="435.6" y="190" font-size="13" fill="#F2F3F7">209</text>
+<rect x="215" y="196" width="350.5" height="15" fill="#F2F3F7"/><text x="572.5" y="208" font-size="13" fill="#F2F3F7">343</text>
+<text x="0" y="255" font-size="15" fill="#F2F3F7">RTX 5070 Ti</text>
+<rect x="215" y="232" width="243.2" height="15" fill="#A9BCFF"/><text x="465.2" y="244" font-size="13" fill="#F2F3F7">238</text>
+<rect x="215" y="250" width="447.5" height="15" fill="#F2F3F7"/><text x="669.5" y="262" font-size="13" fill="#F2F3F7">438</text>
+<text x="0" y="309" font-size="15" fill="#F2F3F7">RTX 5070</text>
+<rect x="215" y="286" width="180.9" height="15" fill="#A9BCFF"/><text x="402.9" y="298" font-size="13" fill="#F2F3F7">177</text>
+<rect x="215" y="304" width="361.7" height="15" fill="#F2F3F7"/><text x="583.7" y="316" font-size="13" fill="#F2F3F7">354</text>
+<text x="0" y="363" font-size="15" fill="#F2F3F7">RTX 3060</text>
+<rect x="215" y="340" width="94.0" height="15" fill="#A9BCFF"/><text x="316.0" y="352" font-size="13" fill="#F2F3F7">92</text>
+<rect x="215" y="358" width="157.4" height="15" fill="#F2F3F7"/><text x="379.4" y="370" font-size="13" fill="#F2F3F7">154</text>
+<text x="0" y="417" font-size="15" fill="#F2F3F7">RTX 3070</text>
+<rect x="215" y="394" width="101.2" height="15" fill="#A9BCFF"/><text x="323.2" y="406" font-size="13" fill="#F2F3F7">99</text>
+<rect x="215" y="412" width="148.2" height="15" fill="#F2F3F7"/><text x="370.2" y="424" font-size="13" fill="#F2F3F7">145</text>
+<text x="0" y="471" font-size="15" fill="#F2F3F7">RTX 4060 Ti 8 GB</text>
+<rect x="215" y="448" width="82.8" height="15" fill="#A9BCFF"/><text x="304.8" y="460" font-size="13" fill="#F2F3F7">81</text>
+<rect x="215" y="466" width="111.4" height="15" fill="#F2F3F7"/><text x="333.4" y="478" font-size="13" fill="#F2F3F7">109</text>
+</svg>

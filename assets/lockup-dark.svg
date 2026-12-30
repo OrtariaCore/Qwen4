@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 40 1020 221"><g transform="translate(50 40) scale(0.92)"><defs><clipPath id="d0"><rect x="-88" y="-300" width="246.168" height="840"/></clipPath><clipPath id="d1"><rect x="163.16" y="-300" width="30.575999999999993" height="840"/></clipPath><clipPath id="d2"><rect x="210.168" y="-300" width="117.832" height="840"/></clipPath></defs><g transform="rotate(45 120 120)"><path class="seg seg0" d="M16,120 a104,104 0 1,0 208,0 a104,104 0 1,0 -208,0 Z M57.5,120 a62.5,62.5 0 1,0 125.0,0 a62.5,62.5 0 1,0 -125.0,0 Z" fill-rule="evenodd" fill="#F2F3F7" clip-path="url(#d0)"/><path class="seg seg1" d="M16,120 a104,104 0 1,0 208,0 a104,104 0 1,0 -208,0 Z M57.5,120 a62.5,62.5 0 1,0 125.0,0 a62.5,62.5 0 1,0 -125.0,0 Z" fill-rule="evenodd" fill="#002FA7" clip-path="url(#d1)"/><path class="seg seg2" d="M16,120 a104,104 0 1,0 208,0 a104,104 0 1,0 -208,0 Z M57.5,120 a62.5,62.5 0 1,0 125.0,0 a62.5,62.5 0 1,0 -125.0,0 Z" fill-rule="evenodd" fill="#002FA7" clip-path="url(#d2)"/></g></g><g fill-rule="evenodd" fill="#F2F3F7" transform="translate(320 104) scale(0.98)">
+    <path transform="translate(0)" d="M26 27H51Q77 27 77 53V74Q77 101 51 101H26Q0 101 0 74V53Q0 27 26 27ZM31 44Q21 44 21 55V73Q21 84 31 84H46Q56 84 56 73V55Q56 44 46 44Z"/>
+    <path transform="translate(86)" d="M0 28H20V41L33 28H64V16L80 0H85V28H108V46H85V76Q85 83 92 83H108V100H85Q64 100 64 80V46H33L21 58V100H0Z"/>
+    <path transform="translate(202)" d="M26 28H75V100H55V90L45 100H24Q0 100 0 74V55Q0 28 26 28ZM31 45Q21 45 21 56V73Q21 83 31 83H44L54 73V45Z"/>
+    <path transform="translate(287)" d="M0 28H20V41L33 28H50V37L41 46H33L21 58V100H0Z"/>
+    <path transform="translate(346)" d="M0 28H21V100H0ZM0 10 8 2H21V11L13 19H0Z"/>
+    <path transform="translate(377)" d="M26 28H75V100H55V90L45 100H24Q0 100 0 74V55Q0 28 26 28ZM31 45Q21 45 21 56V73Q21 83 31 83H44L54 73V45Z"/>
+    <path transform="translate(461)" d="M26 27H50Q75 27 75 52V57H54V54Q54 44 45 44H31Q21 44 21 55V73Q21 84 31 84H45Q54 84 54 74V71H75V76Q75 101 50 101H26Q0 101 0 74V53Q0 27 26 27Z"/>
+    <path transform="translate(544)" d="M26 27H51Q77 27 77 53V74Q77 101 51 101H26Q0 101 0 74V53Q0 27 26 27ZM31 44Q21 44 21 55V73Q21 84 31 84H46Q56 84 56 73V55Q56 44 46 44Z"/>
+    <path transform="translate(630)" d="M0 28H20V41L33 28H50V37L41 46H33L21 58V100H0Z"/>
+    <path transform="translate(684)" d="M26 27H50Q75 27 75 52V70H21V74Q21 85 32 85H45Q54 85 54 78V77H75V78Q75 101 50 101H26Q0 101 0 74V53Q0 27 26 27ZM21 57H55V53Q55 43 45 43H31Q21 43 21 53Z"/>
+  </g></svg>
