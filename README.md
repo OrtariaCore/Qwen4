@@ -96,17 +96,23 @@ Same simulated cards, new documents of about 7,300 tokens. With 11 GiB of RAM, a
 
 **The easy way.** The application looks at your card, advises a model, downloads it and starts it.
 
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-002FA7?style=for-the-badge)](https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/OrtariaCore-Windows.exe) [![Terminal version for Windows](https://img.shields.io/badge/Terminal_version_for_Windows-060608?style=for-the-badge)](https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/OrtariaCore-Terminal-Windows.exe)
+
+Open the file, and OrtariaCore installs itself for your account, without administrator rights. The files are not signed yet, so Windows may show a warning. **Windows is a test version: its engine has never run on a graphics card there.**
+
+Or with one command:
+
 ```bash
 # Linux
-curl -fsSL https://github.com/OrtariaCore/OrtariaCore/releases/download/application-0.2.0/install.sh | sh
+curl -fsSL https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/install.sh | sh
 ```
 
 ```powershell
 # Windows, PowerShell
-irm https://github.com/OrtariaCore/OrtariaCore/releases/download/application-0.2.0/install.ps1 | iex
+irm https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/install.ps1 | iex
 ```
 
-`install-app.sh` and `install-app.ps1` install the version with a window. **Windows is a test version: its engine has never run on a graphics card there.** All the figures of this page come from Linux.
+`install-app.sh` and `install-app.ps1` install the version with a window. All the figures of this page come from Linux.
 
 **By hand**, on Linux, with the CUDA toolkit 13 and an NVIDIA driver 580 or newer:
 
