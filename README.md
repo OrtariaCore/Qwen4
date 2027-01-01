@@ -94,13 +94,7 @@ Same simulated cards, new documents of about 7,300 tokens. With 11 GiB of RAM, a
 
 ## Install
 
-**The easy way.** The application looks at your card, advises a model, downloads it and starts it.
-
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-002FA7?style=for-the-badge)](https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/OrtariaCore-Windows.exe) [![Terminal version for Windows](https://img.shields.io/badge/Terminal_version_for_Windows-060608?style=for-the-badge)](https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/OrtariaCore-Terminal-Windows.exe)
-
-Open the file, and OrtariaCore installs itself for your account, without administrator rights. The files are not signed yet, so Windows may show a warning. **Windows is a test version: its engine has never run on a graphics card there.**
-
-Or with one command:
+[OrtariaCore](https://github.com/OrtariaCore/OrtariaCore) is the engine that runs this model. It needs a GeForce RTX 3000, 4000 or 5000 and the NVIDIA driver 580 or newer. It installs for your account, without administrator rights, and there is nothing else to install.
 
 ```bash
 # Linux
@@ -112,7 +106,16 @@ curl -fsSL https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/i
 irm https://github.com/OrtariaCore/OrtariaCore/releases/latest/download/install.ps1 | iex
 ```
 
-`install-app.sh` and `install-app.ps1` install the version with a window. All the figures of this page come from Linux.
+Then, on both:
+
+```bash
+ortariacore get qwen4
+ortariacore run qwen4
+```
+
+`get` downloads 28.8 GB: the Ungarbled version below, its draft model and its image encoder, checks the files, and goes on from where it was if it is cut. `run` chooses the settings from the memory that is free, then the OpenAI-compatible API is at `http://127.0.0.1:8080/v1`. Ctrl+C stops it. [First question, other programs, problems](https://github.com/OrtariaCore/OrtariaCore#3-start-it).
+
+**Windows is a test version: its engine has never run on a graphics card there.** All the figures of this page come from Linux.
 
 **By hand**, on Linux, with the CUDA toolkit 13 and an NVIDIA driver 580 or newer:
 
@@ -121,12 +124,34 @@ git clone https://github.com/OrtariaCore/OrtariaCore
 cd OrtariaCore
 make cuda-rtx
 
-hf download OrtariaCore/Qwen4-35B-A3B-GGUF --local-dir models/qwen4      # 27.8 GB
-./scripts/serve-qwen4-auto.sh models/qwen4/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf 8080
+# the Ungarbled version; the engine looks for the second file under the same name as the first
+hf download OrtariaCore/Qwen4-35B-A3B-GGUF Qwen4-35B-A3B-Ungarbled-v2-GSQ-RCO-IQ3_XXS-Q5-00001-of-00002.gguf \
+  Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf dflash2.safetensors --local-dir models/qwen4
+ln -s Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf models/qwen4/Qwen4-35B-A3B-Ungarbled-v2-GSQ-RCO-IQ3_XXS-Q5-00002-of-00002.gguf
+./scripts/serve-qwen4-auto.sh models/qwen4/Qwen4-35B-A3B-Ungarbled-v2-GSQ-RCO-IQ3_XXS-Q5-00001-of-00002.gguf 8080
 ```
+
+The first version, `Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf`, is still in the same repository: 27.8 GB with its second file and the draft model.
 
 The OpenAI-compatible API is then at `http://127.0.0.1:8080/v1`.
 
+
+## The Ungarbled version
+
+`ortariacore get qwen4` takes [Ungarbled v2 by Cold-Serve Labs](https://huggingface.co/Cold-ServeLabs/Qwen4-35B-A3B-Ungarbled-v2-JP-DE-FR-PL-GSQ-RCO-GGUF) (Apache-2.0), tuned so that no Chinese characters slip into Japanese, German, French and Polish. We changed one thing: its 81 enlarged Q8_0 tensors were written again in Q5_K. All other tensors are the same bytes.
+
+Measured on one RTX 3090, thinking off, presence_penalty 0, against the first version:
+
+| | First version | Ungarbled v2, Q5 |
+|---|---:|---:|
+| French answers with Chinese, Japanese or Korean characters | 7 of 240 | 0 of 240 |
+| Writing, tokens per second | 210 | 217 |
+| GSM8K, 200 questions | 194 | 195 |
+| HumanEval, 164 tasks | 149 | 153 |
+
+The differences in speed, maths and code are too small to call one better. **All the other figures of this page were measured with the first version**, whose architecture is the same and whose size differs by 0.1 %.
+
+Send `"presence_penalty": 0` with your questions, as in this test: without it the server takes 1.5 when the model does not think.
 
 ## Limits
 
@@ -163,6 +188,6 @@ All the figures, in one file: [`results.json`](results.json).
 
 ## Credits
 
-[Qwen](https://huggingface.co/Qwen/Qwen4-35B-A3B) (model), [ISTA-DASLab](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) (GSQ-RCO weights), [Unsloth](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (second file), [RadixArk](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) (draft model), [Strata](https://github.com/Niko1221/Strata) (MIT, one idea of ours comes from it), and [ds4](https://github.com/antirez/ds4) by Salvatore Sanfilippo and contributors, the project our engine is built on.
+[Qwen](https://huggingface.co/Qwen/Qwen4-35B-A3B) (model), [ISTA-DASLab](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) (GSQ-RCO weights), [Unsloth](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (second file), [RadixArk](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) (draft model), [Cold-Serve Labs](https://huggingface.co/Cold-ServeLabs/Qwen4-35B-A3B-Ungarbled-v2-JP-DE-FR-PL-GSQ-RCO-GGUF) (Ungarbled v2), [Strata](https://github.com/Niko1221/Strata) (MIT, one idea of ours comes from it), and [ds4](https://github.com/antirez/ds4) by Salvatore Sanfilippo and contributors, the project our engine is built on.
 
 Model files: Apache 2.0. Engine: MIT.
